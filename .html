@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Vô Tri 2026</title>
+    <style>
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            text-align: center;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            overflow: hidden;
+        }
+        .container {
+            background-color: white;
+            border-radius: 30px;
+            padding: 50px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+            border: 5px solid #ff1493;
+        }
+        h1 { color: #ff1493; font-size: 3em; margin-bottom: 10px; }
+        #score { font-size: 5em; color: #4b0082; font-weight: bold; }
+        #clickBtn {
+            font-size: 2em;
+            padding: 20px 40px;
+            cursor: pointer;
+            background-color: #ff1493;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            transition: transform 0.1s, background-color 0.2s;
+            box-shadow: 0 8px #b0005a;
+        }
+        #clickBtn:hover { background-color: #ff69b4; }
+        #clickBtn:active {
+            transform: translateY(4px);
+            box-shadow: 0 4px #b0005a;
+        }
+        .votri { font-size: 1.2em; color: #555; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>GAME NHẤN LẸ! 🤣</h1>
+        <p>Điểm của bồ:</p>
+        <div id="score">0</div>
+        <button id="clickBtn">NHẤN MÀI MÔN! 👊</button>
+        <p class="votri">Nhấn đi chờ chi? Nhấn lẹ coi chừng máy cháy á! 🔥💥</p>
+    </div>
+
+    <script>
+        let score = 0;
+        const scoreDisplay = document.getElementById('score');
+        const clickBtn = document.getElementById('clickBtn');
+
+        clickBtn.addEventListener('click', () => {
+            score++;
+            scoreDisplay.innerText = score;
+            
+            // Hiệu ứng vô tri mỗi lần nhấn
+            if (score % 10 === 0) {
+                alert('Á đù! ' + score + ' điểm rồi, pro vậy bồ? ✨💅');
+            }
+        });
+    </script>
+</body>
+</html>
